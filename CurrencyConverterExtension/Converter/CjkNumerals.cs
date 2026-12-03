@@ -124,7 +124,7 @@ internal static class CjkNumerals
                 read = true;
                 continue;
             }
-            else if (Points.IndexOf(c) >= 0 && p + 1 < s.Length && Digits.ContainsKey(s[p + 1]))
+            else if (Points.Contains(c) && p + 1 < s.Length && Digits.ContainsKey(s[p + 1]))
             {
                 // "三点五" is 3.5.
                 decimal scale = 0.1m;
